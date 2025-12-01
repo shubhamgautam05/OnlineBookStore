@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "name": "Story Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 0,
+        "category": "Free",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg?t=st=1733595591~exp=1733599191~hmac=f3ccda5993dee3293c7906ebfdce4149110ed79f1624017f3911cb64c1e974c1&w=740"
+    },
+    {
+        "id": 2,
+        "name": "Comedy Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 200,
+        "category": "Entertainment",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg?t=st=1733595591~exp=1733599191~hmac=f3ccda5993dee3293c7906ebfdce4149110ed79f1624017f3911cb64c1e974c1&w=740"
+    },
+    {
+        "id": 3,
+        "name": "Music Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 150,
+        "category": "Song",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg?t=st=1733595591~exp=1733599191~hmac=f3ccda5993dee3293c7906ebfdce4149110ed79f1624017f3911cb64c1e974c1&w=740"
+    },
+    {
+        "id": 4,
+        "name": "Food Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 0,
+        "category": "Food",
+        "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg?t=st=1733595591~exp=1733599191~hmac=f3ccda5993dee3293c7906ebfdce4149110ed79f1624017f3911cb64c1e974c1&w=740"
+    }
+]
